@@ -38,7 +38,16 @@ Data and product analytics professional focused on transforming operational data
 - **Financial reporting automation** — ETL, recurring reports and exception tracking.
 - **Product analytics** — cohort analysis, funnels and customer segmentation.
 
-Explore the [Data Analyst Portfolio](https://github.com/nipunmishra/data-analyst-portfolio). Public demonstrations use synthetic or public datasets, never confidential employer or client data.
+## Featured projects
+
+| [SQL Business Analytics](https://github.com/nipunmishra/sql-business-analytics) | [Telecom Outage KPI & SLA](https://github.com/nipunmishra/telecom-outage-kpi-analysis) |
+|:---|:---|
+| <a href="https://github.com/nipunmishra/sql-business-analytics"><img src="https://raw.githubusercontent.com/nipunmishra/sql-business-analytics/main/dashboard.png" alt="Monthly revenue and refund dashboard" width="420"></a> | <a href="https://github.com/nipunmishra/telecom-outage-kpi-analysis"><img src="https://raw.githubusercontent.com/nipunmishra/telecom-outage-kpi-analysis/main/dashboard.png" alt="Telecom downtime and root cause dashboard" width="420"></a> |
+| SQL window functions, cohort retention, revenue and refund analysis. | Python, outage reconciliation, SLA reporting and RCA prioritization. |
+
+**[Explore the complete Data Analyst Portfolio →](https://github.com/nipunmishra/data-analyst-portfolio)** — five end-to-end projects covering reporting, reconciliation, sales, churn and inventory.
+
+Public demonstrations use synthetic or public datasets, never confidential employer or client data.
 
 ## Learning and development
 
