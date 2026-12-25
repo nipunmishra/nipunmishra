@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/nipun-mishra-5a5430bb"><strong>LinkedIn</strong></a>
   &nbsp; • &nbsp;
-  <a href="https://github.com/nipunmishra/data-analyst-portfolio/tree/portfolio-review"><strong>Analytics Portfolio (Review)</strong></a>
+  <a href="https://github.com/nipunmishra/data-analyst-portfolio"><strong>Analytics Portfolio</strong></a>
   &nbsp; • &nbsp;
   <a href="https://github.com/nipunmishra"><strong>GitHub</strong></a>
 </p>
@@ -38,7 +38,7 @@ Data and product analytics professional focused on transforming operational data
 - **Financial reporting automation** — ETL, recurring reports and exception tracking.
 - **Product analytics** — cohort analysis, funnels and customer segmentation.
 
-Explore the [Data Analyst Portfolio (review branch)](https://github.com/nipunmishra/data-analyst-portfolio/tree/portfolio-review). Public demonstrations use synthetic or public datasets, never confidential employer or client data.
+Explore the [Data Analyst Portfolio](https://github.com/nipunmishra/data-analyst-portfolio). Public demonstrations use synthetic or public datasets, never confidential employer or client data.
 
 ## Learning and development
 
